@@ -1,0 +1,12 @@
+body{background:#0f1c2e;color:#e8eef6;font-family:'IBM Plex Sans',system-ui,sans-serif}
+.topbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:16px 24px;border-bottom:1px solid #2a3d5a}
+.topbar a{color:#e8eef6;text-decoration:none;margin-right:20px}.topbar .brand{color:#f2b134;font-weight:700;font-size:1.25rem}
+h1{font-weight:700}h2{font-size:1.1rem;margin:32px 0 12px}.muted{color:#9fb0c8}
+.hero{max-width:680px;padding:10vh 0}.hero h1{font-size:clamp(2rem,6vw,3.5rem)}
+.chip{display:inline-block;margin:0 14px 8px 0;color:#f2b134}
+.price{font-size:clamp(2.5rem,8vw,4rem);font-weight:700;font-variant-numeric:tabular-nums}
+.up{color:#4cd19c}.down{color:#ff7b7b}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:20px 0}
+.stats div{background:#182a43;padding:14px;border-radius:6px}.stats b{display:block;font-size:1.4rem}.stats small{color:#9fb0c8}
+.chart{position:relative;height:340px}.small-chart{height:180px}
+.table{--bs-table-bg:transparent}

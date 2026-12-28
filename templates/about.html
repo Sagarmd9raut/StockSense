@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}About | StockSense{% endblock %}
+{% block content %}
+<h1>About this project</h1>
+<p>StockSense helps students and beginners explore share price history.</p>
+<h2>Built with</h2><p>Python, Flask, SQLAlchemy, SQLite, Pandas, NumPy, scikit-learn, Bootstrap and Chart.js.</p>
+<h2>Method</h2><p>Indicators: SMA, EMA, RSI, MACD, daily return and volatility. A Random Forest is trained on older data and tested on newer data, then compared with assuming the price stays unchanged.</p>
+<h2>Limitations</h2><p>The data can be delayed or unavailable. The model ignores news and company results, and may perform no better than a simple guess.</p>
+<h2>Developer</h2><p>Sagar Raut, B.Tech in Computer Science and Engineering.</p>
+{% endblock %}

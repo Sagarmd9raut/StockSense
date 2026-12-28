@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Reports | StockSense{% endblock %}
+{% block content %}
+<h1>Reports and downloads</h1>
+<form id="reportForm" class="d-flex gap-2 mb-3"><input id="reportSymbol" class="form-control w-auto" value="TCS.NS" aria-label="Ticker" required><button class="btn btn-warning">Show report</button></form>
+<div id="note" role="status"></div>
+<div id="reportArea" hidden>
+  <h2 id="companyName"></h2><p id="companyMeta" class="muted"></p><p id="companySummary"></p>
+  <p><a id="csv" class="btn btn-outline-warning">Download CSV</a> <a id="txt" class="btn btn-outline-warning">Download report</a> <a id="png" class="btn btn-outline-warning">Download chart</a></p>
+  <div id="summary" class="stats"></div>
+</div>
+<script src="{{ url_for('static', filename='js/extras.js') }}"></script>
+{% endblock %}

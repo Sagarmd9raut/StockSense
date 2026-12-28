@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Watchlist | StockSense{% endblock %}
+{% block content %}
+<h1>Watchlist</h1>
+<p class="muted">Saved for this browser.</p>
+<form id="addForm" class="d-flex gap-2 mb-3"><input id="addSymbol" class="form-control w-auto" placeholder="e.g. INFY.NS" aria-label="Ticker" required><button class="btn btn-warning">Add stock</button></form>
+<div id="note" role="status"></div>
+<div class="table-responsive"><table class="table"><thead><tr><th>Stock</th><th>Latest close</th><th>Day %</th><th>1 month %</th><th></th></tr></thead><tbody id="watchRows"></tbody></table></div>
+<script src="{{ url_for('static', filename='js/extras.js') }}"></script>
+{% endblock %}

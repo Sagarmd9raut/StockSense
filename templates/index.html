@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <h1>Read a stock before you form an opinion</h1>
+  <p class="muted">Price history, technical indicators and an experimental forecast for Indian and US shares.</p>
+  <form action="/dashboard" class="d-flex gap-2">
+    <input name="symbol" class="form-control form-control-lg" placeholder="Ticker, e.g. TCS.NS" aria-label="Ticker" required>
+    <button class="btn btn-warning btn-lg">View stock</button>
+  </form>
+  <p class="mt-3">{% for s in ["RELIANCE.NS","TCS.NS","INFY.NS","AAPL","MSFT"] %}<a class="chip" href="/dashboard?symbol={{ s }}">{{ s }}</a>{% endfor %}</p>
+</section>
+{% endblock %}

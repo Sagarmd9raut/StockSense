@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Prediction | StockSense{% endblock %}
+{% block content %}
+<div data-page="prediction">
+<h1>Price prediction</h1>
+<p class="alert alert-warning">This is an experiment. Markets are uncertain and this is not investment advice.</p>
+<form id="predictForm" class="d-flex flex-wrap gap-2 mb-3">
+  <input id="ticker" class="form-control w-auto" value="TCS.NS" aria-label="Ticker" required>
+  <select id="days" class="form-select w-auto" aria-label="Trading days ahead"><option value="1">1 day ahead</option><option value="5" selected>5 days ahead</option><option value="10">10 days ahead</option></select>
+  <button class="btn btn-warning">Predict price</button>
+</form>
+<div id="message" role="status"></div>
+<div id="scores" class="stats"></div>
+<h2>Actual and predicted price on test data</h2><div class="chart"><canvas id="testChart"></canvas></div>
+</div>
+{% endblock %}
